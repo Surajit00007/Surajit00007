@@ -35,11 +35,8 @@ I enjoy building practical applications, experimenting with AI tools, developing
   - Worked on a White Balance Enhancement Detection and Control System for RAW DNG image processing.
   - Explored image processing, white-balance estimation, and enhancement techniques.
 
-- **Inlantix — Machine Learning Internship**
+- **InLighnXGlobal Private Limited — Machine Learning Internship**
   - Worked with regression, classification, SVM, and CNN-based approaches.
-
-- **Infosys Springboard — Frontend Internship**
-  - Gained practical exposure to frontend development and implementation.
 
 ---
 
